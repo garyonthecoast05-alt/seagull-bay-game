@@ -1,0 +1,22 @@
+{
+  "buildings": [
+    {
+      "id": "caravan_small",
+      "w": 2,
+      "h": 3,
+      "cost": 50
+    },
+    {
+      "id": "chip_stand",
+      "w": 3,
+      "h": 3,
+      "cost": 150
+    },
+    {
+      "id": "arcade",
+      "w": 4,
+      "h": 3,
+      "cost": 300
+    }
+  ]
+}

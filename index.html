@@ -1,0 +1,32 @@
+<!doctype html>
+<html>
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, user-scalable=no">
+  <title>Seagull Bay – Phone Prototype</title>
+  <!-- Phaser 3 via CDN -->
+  <script src="https://cdn.jsdelivr.net/npm/phaser@3.80.0/dist/phaser.min.js"></script>
+  <style>
+    html, body { margin:0; padding:0; height:100%; background:#20242a; }
+    #game { width:100vw; height:100vh; overflow:hidden; touch-action:none; }
+    .hud { position:fixed; top:8px; left:8px; right:8px; display:flex; gap:8px; justify-content:space-between; color:#fff; font-family:system-ui, -apple-system, Segoe UI, Roboto, Arial; font-weight:700; }
+    .hud .btns { display:flex; gap:6px; }
+    .btn { background:#2e7d32; padding:8px 10px; border-radius:8px; }
+    .btn.disabled { background:#555; }
+  </style>
+</head>
+<body>
+  <div id="game"></div>
+  <div class="hud">
+    <div>💰 <span id="coins">0</span></div>
+    <div class="btns">
+      <div class="btn" id="btn-caravan">Caravan</div>
+      <div class="btn" id="btn-chips">Chips</div>
+      <div class="btn" id="btn-arcade">Arcade</div>
+      <div class="btn" id="btn-save">Save</div>
+      <div class="btn" id="btn-load">Load</div>
+    </div>
+  </div>
+  <script src="main.js"></script>
+</body>
+</html>
